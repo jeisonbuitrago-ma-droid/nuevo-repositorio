@@ -5,7 +5,7 @@
 
 /**
  *
- * @author dbaez
+ * @author lmora
  */
 public class PacienteServicelmpl {
     

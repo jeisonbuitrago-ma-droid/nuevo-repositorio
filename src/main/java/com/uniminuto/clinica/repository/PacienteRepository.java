@@ -11,17 +11,21 @@ import org.springframework.stereotype.Repository;
 
 /**
  *
- * @author dbaez
+ * @author lmora
  */
 
 @Repository
 public interface PacienteRepository extends JpaRepository<Paciente, Long> {
-    
+
     List<Paciente> findByNumerodocumento(String numerodocumento);
-    
+
     List<Paciente> findByGenero(String genero);
-    
+
     List<Paciente> findByTipodocumento(String tipodocumento);
-    
+
     List<Paciente> findByNombre(String nombre);
+      
+    List<Paciente> findAllByOrderByFechanacimientoAsc();
+
+    
 }

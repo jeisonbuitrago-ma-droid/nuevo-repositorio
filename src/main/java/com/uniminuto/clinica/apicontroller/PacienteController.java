@@ -38,4 +38,14 @@ public class PacienteController implements PacienteApi {
     }
 }
 
+    @Override
+    public ResponseEntity<List<Paciente>> listarPorFechaNacimiento() {
+        List<Paciente> pacientes = pacienteService.listarPacientesPorFechaNacimiento();
+        return ResponseEntity.ok(pacientes);
+    }
+    
+    
+    
+    
+    
 }

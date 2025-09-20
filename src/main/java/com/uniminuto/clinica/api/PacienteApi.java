@@ -42,5 +42,27 @@ public interface PacienteApi {
             method = RequestMethod.GET)
     ResponseEntity<List<Paciente>> buscarPorNombre(
     @RequestParam String nombre
-    );
+               );  
+            
+@RequestMapping(value = "/listar-por-fecha-nacimiento",
+            produces = {"application/json"},
+            consumes = {"application/json"},
+            method = RequestMethod.GET)
+    ResponseEntity<List<Paciente>>listarPorFechaNacimiento(
+    
+                 
+      );      
+            
+            
+    
+     
+    
+    
+    
+    
+    
+    
+    
+    
+    
 }

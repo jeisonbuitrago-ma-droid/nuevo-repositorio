@@ -4,7 +4,6 @@ import com.uniminuto.clinica.entity.Paciente;
 import com.uniminuto.clinica.repository.PacienteRepository;
 import com.uniminuto.clinica.service.PacienteService;
 import java.util.List;
-import java.util.Optional;
 import org.apache.coyote.BadRequestException;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -33,6 +32,14 @@ public class PacienteServiceImpl implements PacienteService {
     }
     return pacientes;
     
+    }
+
+    @Override
+    public List<Paciente> listarPacientesPorFechaNacimiento() {
+       return pacienteRepository.findAllByOrderByFechanacimientoAsc();
+       
+                
+        
     }
     
     }

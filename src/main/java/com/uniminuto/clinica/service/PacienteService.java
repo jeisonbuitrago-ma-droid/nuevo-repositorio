@@ -9,7 +9,7 @@ import org.apache.coyote.BadRequestException;
 
 /**
  *
- * @author dbaez
+ * @author 
  */
 public interface PacienteService {
     
@@ -18,5 +18,7 @@ List<Paciente> encontrarTodosLosPacientes();
 List<Paciente> buscarPorGenero(String genero);
 
 List<Paciente> buscarPorNombre(String nombre) throws BadRequestException;
+
+List<Paciente> listarPacientesPorFechaNacimiento() ;
     
 }
